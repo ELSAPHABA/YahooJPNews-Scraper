@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Scraper runtime
+/outputs/
+/Checkpoint.json*
+/.crawl/
+/.smoke/
+.env.*
+!.env.example
